@@ -1,25 +1,12 @@
 <div align="center">
 
-<img src="https://epigram.news/static/images/epigram-og.png" alt="Epigram - AI-powered news summaries" width="100%" />
 
 # Epigram
 
-[![Announcement](https://img.shields.io/badge/X-Announcement-black)](https://x.com/Sandeepg33k/status/1875373269307814113)
-[![License](https://img.shields.io/badge/license-AGPL--3.0-blue)](/LICENSE.md)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/panda-sandeep/epigram/pulls)
-
 Open-Source, Free, and AI-Powered News in Short.
 
-**[Try Epigram.news »](https://epigram.news)**
-
-[Features](#-features) •
-[Tech Stack](#️-tech-stack) •
-[Getting Started](#-getting-started) •
-[Deployment](#-deployment) •
-[Contributing](#-contributing)
-
 <p align="center">
-  <em>Built by humans, optimized by AI, with ❤️ from SF.</em>
+  <em>Built by humans, optimized by AI</em>
 </p>
 
 </div>
@@ -60,7 +47,7 @@ Our goal is to use AI to make quality news easy to access, understand, and perso
 
 1. **Clone the repository**:
     ```bash
-    git clone https://github.com/panda-sandeep/epigram
+    git clone https://github.com/Nabeel-Farooq/epigram
     ```
 
 2. **Navigate to the project directory**:
@@ -127,29 +114,6 @@ Deploy to any platform supporting Next.js:
 - [Google Cloud Run](https://cloud.google.com/run?utm_source=github&utm_medium=epigram)
 - [AWS Amplify](https://aws.amazon.com/amplify?utm_source=github&utm_medium=epigram)
 
-## 🤝 Contributing
-
-We welcome contributions! Here's how you can help:
-
-1. [Fork](https://github.com/panda-sandeep/epigram/fork) the repository
-2. Create your feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-You can also:
-- [Report bugs](https://github.com/panda-sandeep/epigram/issues)
-- [Request features](https://github.com/panda-sandeep/epigram/issues)
-- [Submit PRs](https://github.com/panda-sandeep/epigram/pulls)
-
 ## 📝 License
 
 This project is licensed under the GNU Affero General Public License v3.0 (AGPL-3.0) - see the [LICENSE.md](/LICENSE.md) file for details.
-
----
-
-<div align="center">
-  <b>Contributors</b> &nbsp;•&nbsp; 
-  <a href="https://x.com/sandeepg33k">Sandeep Panda</a> &nbsp;•&nbsp; 
-  <a href="https://x.com/fazlerocks">Fazle</a>
-</div>
